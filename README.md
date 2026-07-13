@@ -1,0 +1,1 @@
+Job Scraper Pipeline is an automated data extraction tool built with Python, designed to seamlessly harvest job postings from the web. Powered by requests and BeautifulSoup, the pipeline connects to target job boards, parses raw HTML, and meticulously extracts critical employment data—specifically Job Titles, Companies, and Locations.
